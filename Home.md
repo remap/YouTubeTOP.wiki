@@ -1,3 +1,6 @@
+Overview
+===
+This project devoted for implementing a custom TouchDesigner TOP based on C++ code which allows to stream any video from Youtube (or any other video-hosting service).
 The task of streaming video from Youtube is comprised by two independent steps:
 
 1. Obtain a video URL from the given service URL.
@@ -17,3 +20,22 @@ There are several separate TouchDesigner components which can be used independen
 There is a TouchDesigner patch *sample1.toe* which demonstrates the use of YouTubeTOP :
 
 ![sample youtube project](https://github.com/remap/YouTubeTOP/blob/master/res/sample.PNG)
+
+Requirements
+===
+1. TouchDesigner 32-Bit Build 31900 (Commercial or Educational License)
+2. [youtube-dl](https://rg3.github.io/youtube-dl/)
+3. [Youtube Data API Key](https://developers.google.com/youtube/android/player/register) for making Youtube Data API requests 
+
+Support
+===
+The code of this project is provided as open source with the hope that people will contribute back improvements and fixes, and make any derivative works similarly available to the community. There is no official support for this project either (installation, compiling, testing, troubleshooting, etc.). However you may freely contact the author Peter Gusev (peter-at-remap-dot-ucla-dot-edu) with any questions regarding this project.
+
+As for now, there are at least two feature requests for this project:
+
+* Support 64-bit architecture
+* Audio channel output
+
+License
+===
+See LICENSE and LICENSE.LESSER files in the repository for more details.
