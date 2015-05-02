@@ -25,7 +25,8 @@ Requirements
 ===
 1. TouchDesigner 32-Bit Build 31900 (Commercial or Educational License)
 2. [youtube-dl](https://rg3.github.io/youtube-dl/)
-3. [Youtube Data API Key](https://developers.google.com/youtube/android/player/register) for making Youtube Data API requests 
+3. [libVLC](https://wiki.videolan.org/LibVLC/) (Win32 binaries and headers should be placed on the same level with the project's folder)
+4. [Youtube Data API Key](https://developers.google.com/youtube/android/player/register) for making Youtube Data API requests 
 
 Support
 ===
